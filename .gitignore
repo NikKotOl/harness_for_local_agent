@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+# Agent data
+/workspace/
+/history.json
+
+# Local configuration
+.env.*
+!.env.example
